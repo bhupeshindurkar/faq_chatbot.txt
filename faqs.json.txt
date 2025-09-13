@@ -1,0 +1,14 @@
+[
+  {
+    "question": "How can I reset my password?",
+    "answer": "Click 'Forgot password' on the login page and follow the email instructions."
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "You can return items within 30 days if unused and in original packaging."
+  },
+  {
+    "question": "How do I track my order?",
+    "answer": "After shipping we send a tracking number to your email; use it on the carrier site."
+  }
+]
